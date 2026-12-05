@@ -109,8 +109,21 @@
   // stage (first unfinished chapter) and overall completion. Collapsible;
   // the preference is kept in the shared UI prefs under 'd4tk-overview'.
   (function seasonWidget() {
-    var seasonsData = (window.D4TK_DATA && D4TK_DATA.seasons) || null;
-    if (!seasonsData || !seasonsData.seasons.length) return;
+    var pctEl = document.getElementById('pct-season');
+    var barEl = document.getElementById('bar-season');
+    var metaEl = document.getElementById('meta-season');
+    var card = document.getElementById('season-card');
+    var toggle = document.getElementById('season-collapse');
+    function fail(msg) {
+      if (pctEl) pctEl.textContent = '–';
+      if (metaEl) metaEl.textContent = msg;
+      if (barEl) barEl.style.width = '0%';
+    }
+    var seasonsData = (window.D4TK_DATA && window.D4TK_DATA.seasons) || null;
+    if (!seasonsData || !seasonsData.seasons || !seasonsData.seasons.length) {
+      fail('Season data unavailable — reload the page.');
+      return;
+    }
     var activeNum = seasonsData.activeSeason || 16;
 
     // Season objective ids used to live in the achievements store; move them
@@ -131,14 +144,15 @@
       var m = /^Season (\d+)$/.exec(c.name);
       if (m && parseInt(m[1], 10) === activeNum) cat = c;
     });
-    if (!cat) return;
+    if (!cat) {
+      fail('Season ' + activeNum + ' data not found.');
+      return;
+    }
     var cs = D4TK.slug(cat.name);
 
-    var pctEl = document.getElementById('pct-season');
-    var barEl = document.getElementById('bar-season');
-    var metaEl = document.getElementById('meta-season');
     if (!pctEl || !barEl || !metaEl) return;
 
+    try {
     var total = 0, done = 0, stage = null, stageDone = 0, stageTotal = 0;
     var chaptersTotal = 0, chaptersDone = 0;
     var lastName = null, lastN = 0, lastT = 0;
@@ -176,9 +190,12 @@
         ' complete · current: ' + (stage || '—') + ' (' + stageDone + ' / ' + stageTotal + ')' +
         ' · objectives ' + done + ' / ' + total;
     }
+    } catch (err) {
+      fail('Season data could not be processed.');
+      if (window.console && window.console.error) window.console.error(err);
+      return;
+    }
 
-    var card = document.getElementById('season-card');
-    var toggle = document.getElementById('season-collapse');
     if (!card || !toggle) return;
     var prefs = D4TK.loadUiPrefs('d4tk-overview');
     function applyCollapsed(collapsed) {
