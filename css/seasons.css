@@ -1,0 +1,73 @@
+/* Seasons page — bordered, numbered season buttons above the tracker */
+
+.season-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .45rem;
+  margin-bottom: 1.4rem;
+}
+
+.season-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  min-width: 2.4rem;
+  justify-content: center;
+  padding: .45rem .7rem;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  font-family: Cinzel, serif;
+  font-size: .95rem;
+  cursor: pointer;
+  transition: all .2s;
+}
+.season-btn:hover {
+  border-color: var(--blood-hi);
+  color: #e8dcc3;
+}
+.season-btn.active {
+  border-color: var(--gold);
+  color: var(--gold);
+  box-shadow: 0 0 12px rgba(201, 163, 74, .18);
+}
+
+/* Diablo's green seasonal leaf marks the active season on its button and in
+   the season's collapsible section header. The green border is only applied
+   while the active season is also the selected one — unselected buttons keep
+   the same grey border as all the others. */
+.season-btn .leaf-wrap { display: none; line-height: 0; }
+.season-btn.seasonal .leaf-wrap { display: inline-flex; }
+.season-btn.seasonal.active {
+  border-color: #58b368;
+  color: #8fd694;
+  box-shadow: 0 0 12px rgba(88, 179, 104, .22);
+}
+/* Non-collapsible season info line: number, name, start/end dates */
+.season-info {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .4rem 1rem;
+  padding: .9rem 1.1rem;
+  margin-bottom: 1.2rem;
+  background: var(--panel);
+  border: 1px solid var(--border);
+}
+.season-info-name {
+  font-size: 1.1rem; letter-spacing: .1em; text-transform: uppercase;
+  color: #ddd0b8;
+}
+.season-info-name .season-title { text-transform: none; letter-spacing: .04em; color: var(--gold); }
+.season-info-name .leaf-wrap { display: inline-flex; line-height: 0; vertical-align: -2px; }
+.season-info-dates { color: var(--text-dim); font-size: .8rem; letter-spacing: .06em; }
+
+/* Capstone (rank gate) rows: listed last in their chapter, highlighted gold */
+.item.capstone .name { color: var(--gold); font-weight: 700; }
+.item-flag.capstone-hit { color: var(--gold); }
+
+@media (max-width: 640px) {
+  .season-btn { min-width: 2rem; padding: .4rem .5rem; font-size: .85rem; }
+}

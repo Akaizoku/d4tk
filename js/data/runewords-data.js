@@ -1,11 +1,13 @@
 // Runewords reference data — all 19 Season 15 runewords (Lord of Hatred).
+// ARCHIVED: runewords were removed in Season 16 (patch 3.3.0) and may return in
+// a future season; shown on the "Runewords (archived)" tab of the runes page.
 // Source: D4Guides.gg — "Diablo 4 Runewords: All 19 Runewords from Season 15"
 // (d4guides.gg/en/news/diablo-4-runewords-all-19-runewords-from-season-15), patch 3.2.1.
 // Structure: { intro, howto: [...], runewords: [{ name, runes, bases, variants, affixes, power? }] }
 // Values in brackets are roll ranges; "?" marks values not yet known in game.
 window.D4TK_DATA = window.D4TK_DATA || {};
 window.D4TK_DATA.runewords = {
-  "intro": "Season 15 runewords are Diablo II classics crafted in the Horadric Cube: one Common (white) base item plus the runes in a fixed order. The result is a unique with fixed affixes — it cannot be tempered, but its values sit well above regular legendaries. An Ancestral Common base gives higher Item Power. Magic, Rare and Legendary bases are not accepted.",
+  "intro": "ARCHIVED — runewords were removed in Season 16 (patch 3.3.0) and are no longer craftable. Season 15 runewords were Diablo II classics crafted in the Horadric Cube: one Common (white) base item plus the runes in a fixed order. The result was a unique with fixed affixes — it could not be tempered, but its values sat well above regular legendaries. An Ancestral Common base gave higher Item Power. Magic, Rare and Legendary bases were not accepted.",
   "howto": [
     "Get a Common (white) base item of the right type — ideally Ancestral; its affixes don't matter",
     "Add all runes of the recipe to the Horadric Cube in the listed order",

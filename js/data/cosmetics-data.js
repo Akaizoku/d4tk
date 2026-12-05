@@ -1,7 +1,7 @@
 // Cosmetics tracker data.
 // Base-game armor and weapon transmogs are imported from the "Armor" and "Weapons" tabs
 // of the "Cosmetics 3.0.0" spreadsheet (every non-shop/event/seasonal wardrobe cosmetic).
-// Seasons 8-15 and the permanent reward sections are curated by hand. Categories carry a
+// Seasons 8-16 and the permanent reward sections are curated by hand. Categories carry a
 // "group" ("Game" or "Season") rendered as a divider; seasonal sections are grouped into
 // subcategories by item class. Structure matches D4TK.create() in js/tracker.js -
 // item: [name, description, tag, url].
@@ -8765,6 +8765,292 @@ window.D4TK_DATA.cosmetics = [
                                                     "Emblem — capstone reward",
                                                     "Season Rank",
                                                     "https://progametalk.com/diablo-4/season-15-season-rank-challenges-rewards/"
+                                                ]
+                                            ]
+                              }
+                          ]
+    },
+    {
+        "name":  "Season 16",
+        "tag":  "Tyrael\u0027s Gambit",
+        "group":  "Season",
+        "subcategories":  [
+                              {
+                                  "name":  "Armor",
+                                  "items":  [
+                                                [
+                                                    "Kuwagata Emperor Armor Bundle",
+                                                    "Deluxe — instant unlock for all 8 classes",
+                                                    "Deluxe BP",
+                                                    "https://news.blizzard.com/en-us/article/24316979/advance-the-war-against-death-in-season-of-tyraels-gambit"
+                                                ],
+                                                [
+                                                    "Kuwagata Emperor Helm & Chest",
+                                                    "Helm & chest — Armor Reliquary completion reward (redeem all other Armor Reliquary rewards)",
+                                                    "Paid Armor Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Kuwagata\u0027s Kote",
+                                                    "Gloves — Free Reliquary completion reward (redeem all other Free Reliquary rewards)",
+                                                    "Free Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Kuwagata\u0027s Kusazuri",
+                                                    "Pants — Beasts Reliquary completion reward (redeem all other Beasts Reliquary rewards)",
+                                                    "Paid Beasts Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Kuwagata\u0027s Suneate",
+                                                    "Boots — Weapons Reliquary completion reward (redeem all other Weapons Reliquary rewards)",
+                                                    "Paid Weapons Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Yokai General Barbarian Armor",
+                                                    "Armor Reliquary — Barbarian armor set",
+                                                    "Paid Armor Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Yokai General Druid Armor",
+                                                    "Armor Reliquary — Druid armor set",
+                                                    "Paid Armor Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Yokai General Necromancer Armor",
+                                                    "Armor Reliquary — Necromancer armor set",
+                                                    "Paid Armor Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Yokai General Paladin Armor",
+                                                    "Armor Reliquary — Paladin armor set",
+                                                    "Paid Armor Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Yokai General Rogue Armor",
+                                                    "Armor Reliquary — Rogue armor set",
+                                                    "Paid Armor Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Yokai General Sorcerer Armor",
+                                                    "Armor Reliquary — Sorcerer armor set",
+                                                    "Paid Armor Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Yokai General Spiritborn Armor",
+                                                    "Armor Reliquary — Spiritborn armor set",
+                                                    "Paid Armor Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Yokai General Warlock Armor",
+                                                    "Armor Reliquary — Warlock armor set",
+                                                    "Paid Armor Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ]
+                                            ]
+                              },
+                              {
+                                  "name":  "Weapons",
+                                  "items":  [
+                                                [
+                                                    "Cross Spear of the Yokai",
+                                                    "Polearm — Free Reliquary",
+                                                    "Free Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Gunbai of the Yokai",
+                                                    "Wand — Weapons Reliquary",
+                                                    "Paid Weapons Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Jagged Impaler",
+                                                    "Two-handed polearm — watch 2 hours of D4 streams, Dec 1–15, 2026",
+                                                    "Twitch Drop",
+                                                    "https://news.blizzard.com/en-us/article/24316979/advance-the-war-against-death-in-season-of-tyraels-gambit"
+                                                ],
+                                                [
+                                                    "Kuwagata\u0027s Flail",
+                                                    "Flail — Weapons Reliquary",
+                                                    "Paid Weapons Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Kuwagata\u0027s Grinning Shield",
+                                                    "Shield — Weapons Reliquary",
+                                                    "Paid Weapons Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Kuwagata\u0027s Horned Bow",
+                                                    "Bow — Weapons Reliquary",
+                                                    "Paid Weapons Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Kuwagata\u0027s Katate-uchi",
+                                                    "Sword — Weapons Reliquary",
+                                                    "Paid Weapons Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Kuwagata\u0027s Masakari",
+                                                    "Two-handed axe — Weapons Reliquary",
+                                                    "Paid Weapons Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Kuwagata\u0027s War Club",
+                                                    "Mace — Weapons Reliquary",
+                                                    "Paid Weapons Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Nata of the Yokai",
+                                                    "Axe — Beasts Reliquary",
+                                                    "Paid Beasts Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Noxoiect",
+                                                    "Dagger — watch 2 hours of D4 streams, Nov 24–25, 2026",
+                                                    "Twitch Drop",
+                                                    "https://news.blizzard.com/en-us/article/24316979/advance-the-war-against-death-in-season-of-tyraels-gambit"
+                                                ],
+                                                [
+                                                    "Shinai of the Yokai",
+                                                    "Two-handed sword — Armor Reliquary",
+                                                    "Paid Armor Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Tooth of the Yokai",
+                                                    "Dagger — Free Reliquary",
+                                                    "Free Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ]
+                                            ]
+                              },
+                              {
+                                  "name":  "Offhand",
+                                  "items":  [
+                                                [
+                                                    "Koi Lantern",
+                                                    "Focus (offhand) — Free Reliquary",
+                                                    "Free Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ]
+                                            ]
+                              },
+                              {
+                                  "name":  "Mounts",
+                                  "items":  [
+                                                [
+                                                    "Kabutomushi",
+                                                    "Mount — Beasts Reliquary",
+                                                    "Paid Beasts Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Ki-rin",
+                                                    "Mount — Free Reliquary",
+                                                    "Free Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Lion of Kuwagata",
+                                                    "Mount — Beasts Reliquary",
+                                                    "Paid Beasts Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ]
+                                            ]
+                              },
+                              {
+                                  "name":  "Mount Armor",
+                                  "items":  [
+                                                [
+                                                    "Kabutomushi\u0027s Pride",
+                                                    "Mount armor — Beasts Reliquary",
+                                                    "Paid Beasts Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Kuwagata\u0027s Barding",
+                                                    "Mount armor — Beasts Reliquary",
+                                                    "Paid Beasts Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Red Bridle of the Ki-rin",
+                                                    "Mount armor — Free Reliquary",
+                                                    "Free Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ]
+                                            ]
+                              },
+                              {
+                                  "name":  "Mount Trophy",
+                                  "items":  [
+                                                [
+                                                    "Hitodama Lantern",
+                                                    "Mount trophy — Beasts Reliquary",
+                                                    "Paid Beasts Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ]
+                                            ]
+                              },
+                              {
+                                  "name":  "Pets",
+                                  "items":  [
+                                                [
+                                                    "Aka-oni",
+                                                    "Companion pet — Deluxe-exclusive",
+                                                    "Deluxe BP",
+                                                    "https://news.blizzard.com/en-us/article/24316979/advance-the-war-against-death-in-season-of-tyraels-gambit"
+                                                ],
+                                                [
+                                                    "Ao-oni",
+                                                    "Pet — Beasts Reliquary",
+                                                    "Paid Beasts Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ]
+                                            ]
+                              },
+                              {
+                                  "name":  "Town Portals",
+                                  "items":  [
+                                                [
+                                                    "Doorway of the Kami",
+                                                    "Town portal — Free Reliquary",
+                                                    "Free Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ],
+                                                [
+                                                    "Gate of Falling Blossoms",
+                                                    "Town portal — Armor Reliquary",
+                                                    "Paid Armor Reliquary",
+                                                    "https://game8.co/games/Diablo-4/archives/640409"
+                                                ]
+                                            ]
+                              },
+                              {
+                                  "name":  "Back",
+                                  "items":  [
+                                                [
+                                                    "Sashimono of the Emperor",
+                                                    "Back trophy — Deluxe-exclusive",
+                                                    "Deluxe BP",
+                                                    "https://news.blizzard.com/en-us/article/24316979/advance-the-war-against-death-in-season-of-tyraels-gambit"
                                                 ]
                                             ]
                               }

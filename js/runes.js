@@ -1,7 +1,8 @@
-// Runes & Runewords page — top: the rune ladder table (sortable, with a
-// checkbox per rune); bottom: the runewords table (sortable columns, search
-// box, item-piece filter). Ticking runes highlights the runewords whose
-// required runes are all selected.
+// Runes & Runewords page — "Runes" tab: the rune ladder table (sortable, with
+// a checkbox per rune); "Runewords (archived)" tab: the runewords table
+// (sortable columns, search box, item-piece filter) — runewords were removed in
+// Season 16 (patch 3.3.0) and are kept for reference. Ticking runes highlights
+// the runewords whose required runes are all selected.
 // Data: js/data/runes-data.js + js/data/runewords-data.js.
 (function () {
   'use strict';
@@ -23,10 +24,11 @@
   ];
 
   function start() {
-    var main = document.getElementById('runes');
+    var runesMain = document.getElementById('page-runes');
+    var rwMain = document.getElementById('page-runewords');
     var runeData = (window.D4TK_DATA && window.D4TK_DATA.runes) || { runes: [] };
     var rwData = (window.D4TK_DATA && window.D4TK_DATA.runewords) || { runewords: [] };
-    if (!main) return;
+    if (!runesMain) return;
 
     var OWNED_KEY = 'd4tk-runes-owned';
     var selected = (window.D4TK && D4TK.loadStore) ? D4TK.loadStore(OWNED_KEY) : {};   // rune name -> count owned
@@ -66,7 +68,7 @@
     var uiPrefs = (window.D4TK && D4TK.loadUiPrefs) ? D4TK.loadUiPrefs('d4tk-runes') : {};
     uiPrefs.collapsed = uiPrefs.collapsed || {};
 
-    function section(title) {
+    function section(title, parent) {
       var el = document.createElement('section');
       el.className = 'rune-sec';
       var head = document.createElement('div');
@@ -82,7 +84,7 @@
       body.className = 'rune-body';
       el.appendChild(body);
       if (uiPrefs.collapsed[title]) el.classList.add('collapsed');
-      main.appendChild(el);
+      parent.appendChild(el);
       return body;
     }
 
@@ -156,7 +158,7 @@
     }
 
     if (runeData.runes && runeData.runes.length) {
-      var runesBody = section('Runes');
+      var runesBody = section('Runes', runesMain);
       var ownedCount = document.createElement('span');
       ownedCount.className = 'rune-count';
       runesBody.parentElement.querySelector('.rune-head').appendChild(ownedCount);
@@ -226,7 +228,40 @@
       renderRuneRows();
     }
 
-    // ---------- Bottom section: runewords ----------
+    // ---------- Archived tab: the 12 Season 15 runes removed in Season 16 ----------
+    var archivedMain = document.getElementById('page-archived-runes');
+    if (archivedMain && runeData.archivedRunes && runeData.archivedRunes.length) {
+      var arBody = section('Removed Season 15 runes', archivedMain);
+      var arTable = document.createElement('table');
+      arTable.className = 'rune-table';
+      var arThead = document.createElement('thead');
+      var arHeadRow = document.createElement('tr');
+      RUNE_COLUMNS.forEach(function (col) {
+        var th = document.createElement('th');
+        th.className = col.cls;
+        th.textContent = col.label;
+        arHeadRow.appendChild(th);
+      });
+      arThead.appendChild(arHeadRow);
+      arTable.appendChild(arThead);
+      var arTbody = document.createElement('tbody');
+      arTable.appendChild(arTbody);
+      runeData.archivedRunes.forEach(function (r) {
+        var tr = document.createElement('tr');
+        tr.className = 'rune-row';
+        tr.innerHTML =
+          '<td class="c-rune"><span class="name">' + r.name + '</span></td>' +
+          '<td class="c-type"><span class="type ' + r.type.toLowerCase() + '">' + r.type + '</span></td>' +
+          '<td class="c-season"><span class="season ' + r.season.toLowerCase() + '">' + r.season + '</span></td>' +
+          '<td class="c-rarity"><span class="rarity r-' + r.rarity.toLowerCase() + '">' + r.rarity + '</span></td>' +
+          '<td class="c-effect">' + (r.effect || '') + '</td>' +
+          '<td class="c-upgrade">' + upgradeHtml(r) + '</td>';
+        arTbody.appendChild(tr);
+      });
+      arBody.appendChild(arTable);
+    }
+
+    // ---------- Archived tab: runewords ----------
     if (rwData.runewords && rwData.runewords.length) {
       var rwSort = { key: 'name', dir: 1 }; // alphabetical by runeword name by default
       var searchQ = '';
@@ -248,7 +283,7 @@
         return true;
       }
 
-      var rwBody = section('Runewords');
+      var rwBody = rwMain ? section('Runewords', rwMain) : null;
       var rwTable = document.createElement('table');
       rwTable.className = 'rune-table rw-table';
       var rwThead = document.createElement('thead');

@@ -480,7 +480,7 @@ input:checked + .box {
    consistent UI. When the last row is not full, the last item expands over
    the unused cells (two items: 3:1 and 3:2+3:3). The span is set by JS via
    D4TK.layoutCheckGrid(). */
-.check-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
+.check-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
 /* Item rows everywhere (trackers, fishing): the name always shows in full —
    never truncated — and the description flows directly after it, truncating
@@ -506,7 +506,7 @@ footer {
 }
 footer a { color: var(--gold); text-decoration: none; }
 footer a:hover { text-decoration: underline; }
-footer a.gh { color: #e8dcc3; }
+footer a.gh { color: #e8dcc3; display: inline-block; padding-top: .55rem; }
 footer a.gh:hover { text-decoration: none; color: var(--gold); }
 footer a.gh svg { width: 20px; height: 20px; vertical-align: -4px; }
 footer a.ref { color: inherit; text-decoration: none; }
@@ -530,3 +530,55 @@ footer a.ref:hover { text-decoration: underline; }
   font-size: .85rem; line-height: 1.6; font-style: italic;
 }
 .load-error code { color: var(--gold); font-style: normal; }
+
+/* ---------------------------------------------------------------
+   Responsive — phones and narrow windows (same 640px breakpoint as
+   the per-page stylesheets) */
+@media (max-width: 640px) {
+  html, body { overflow-x: hidden; }
+  body { padding-bottom: 3rem; }
+  .wrap { padding: 0 .7rem; }
+
+  /* Top navigation: compact, menu pinned inside the viewport */
+  .topnav { margin-bottom: 1.4rem; }
+  .topnav .inner { min-height: 3.1rem; padding: 0 .55rem; }
+  .topnav .brand { font-size: .92rem; letter-spacing: .1em; padding: .55rem .6rem .55rem 0; }
+  .topnav .wb-timer { font-size: .68rem; padding: .55rem .25rem .55rem .55rem; }
+  .topnav .nav-active-label { font-size: .76rem; letter-spacing: .06em; padding: .55rem .4rem .55rem .55rem; }
+  .topnav .burger-btn { width: 40px; height: 32px; margin-left: .5rem; gap: 4px; }
+  .topnav .burger-btn span { width: 18px; }
+  .topnav .burger-menu { min-width: 170px; max-width: calc(100vw - 1.1rem); }
+  .topnav .burger-menu a.tool { padding: .7rem 1rem; font-size: .84rem; }
+
+  /* Page header */
+  header { margin-bottom: 1.4rem; }
+  .divider { margin-top: .9rem; max-width: 100%; }
+
+  /* Controls: the search input may take a full row */
+  .controls input { width: min(200px, 100%); }
+
+  /* Item rows: long names wrap instead of overflowing the row;
+     fixed cosmetics columns shrink proportionally */
+  .item { gap: .5rem; padding: .5rem .6rem; }
+  .item .name { white-space: normal; overflow-wrap: break-word; }
+  .cosmetics-list .item .name       { flex: 0 1 min(var(--cos-name-w, 290px), 46vw); }
+  .cosmetics-list .item .item-type   { flex: 0 1 min(var(--cos-type-w, 84px), 15vw); }
+  .cosmetics-list .item .item-detail { flex: 0 1 min(var(--cos-detail-w, 130px), 19vw); }
+  .cosmetics-list .item .item-class  { flex: 0 1 min(var(--cos-class-w, 104px), 17vw); }
+}
+
+@media (max-width: 420px) {
+  /* Very narrow phones: drop the active-page label (the burger menu
+     already highlights the current page) so the bar stays on one row,
+     and hide the page title from the header to save vertical space
+     (the ornamental divider stays) */
+  .topnav .nav-active-label { display: none; }
+  header h1, header .subtitle { display: none; }
+  header { margin-bottom: 1rem; }
+}
+
+@media (max-width: 340px) {
+  /* Extremely narrow: not enough room for the top bar even without the
+     page label — hide the world boss timer as well */
+  .topnav .wb-timer { display: none; }
+}
