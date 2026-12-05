@@ -7,15 +7,15 @@
 
 .tracker-card {
   display: block;
-  background: var(--panel);
-  border: 1px solid var(--border);
+  background: var(--panel, #141110);
+  border: 1px solid var(--border, #3a2e26);
   padding: 1.2rem 1.3rem;
   text-decoration: none;
-  color: var(--text);
+  color: var(--text, #c9bba6);
   transition: border-color .2s, box-shadow .2s, transform .2s;
 }
 .tracker-card:hover {
-  border-color: var(--blood-hi);
+  border-color: var(--blood-hi, #c1352c);
   box-shadow: 0 0 18px rgba(138,28,28,.25);
   transform: translateY(-2px);
 }
@@ -32,29 +32,29 @@
 }
 .tracker-card:hover .card-name { color: #e8dcc3; }
 .card-pct {
-  font-size: 1.5rem; color: var(--gold); flex: none;
+  font-size: 1.5rem; color: var(--gold, #c9a34a); flex: none;
   text-shadow: 0 0 12px rgba(201,163,74,.35);
 }
 
 .card-bar {
-  height: 6px; background: var(--bg);
-  border: 1px solid var(--border);
+  height: 6px; background: var(--bg, #0c0a09);
+  border: 1px solid var(--border, #3a2e26);
   margin-bottom: .7rem;
 }
 .card-bar > div {
   height: 100%; width: 0;
-  background: linear-gradient(90deg, var(--blood), var(--gold));
+  background: linear-gradient(90deg, var(--blood, #8a1c1c), var(--gold, #c9a34a));
   transition: width .35s ease;
 }
 
 .card-meta {
-  font-size: .78rem; color: var(--text-dim); letter-spacing: .04em;
+  font-size: .78rem; color: var(--text-dim, #7d7160); letter-spacing: .04em;
   margin-bottom: .5rem;
 }
 
 
 .card-desc {
-  font-size: .8rem; font-style: italic; color: var(--text-dim);
+  font-size: .8rem; font-style: italic; color: var(--text-dim, #7d7160);
   line-height: 1.5;
 }
 
@@ -65,7 +65,7 @@
 .season-card.collapsed .card-pct { display: none; }
 .season-collapse {
   cursor: pointer;
-  color: var(--text-dim);
+  color: var(--text-dim, #7d7160);
   font-size: .75rem;
   padding: .2rem .35rem;
   flex: none;
