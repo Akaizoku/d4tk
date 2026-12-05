@@ -3,8 +3,8 @@
 A collection of Diablo-themed trackers for [Diablo IV](https://diablo4.blizzard.com/en-us/).
 
 [![Expansion](https://img.shields.io/badge/expansion-Lord%20of%20Hatred-8a1c1c)](https://diablo4.blizzard.com/en-us/lord-of-hatred)
-[![Season](https://img.shields.io/badge/season-15-c9a34a)](https://diablo4.blizzard.com/en-us/season)
-[![Patch](https://img.shields.io/badge/patch-3.2.4-1e40af)](https://news.blizzard.com/en-us/article/24295395/diablo-iv-patch-notes)
+[![Season](https://img.shields.io/badge/season-16-c9a34a)](https://diablo4.blizzard.com/en-us/season)
+[![Patch](https://img.shields.io/badge/patch-3.3.0-1e40af)](https://news.blizzard.com/en-us/article/24316980/diablo-iv-patch-notes)
 
 ## Table of Contents <!-- omit in toc -->
 
@@ -15,6 +15,7 @@ A collection of Diablo-themed trackers for [Diablo IV](https://diablo4.blizzard.
   - [Cosmetics Tracker](#cosmetics-tracker)
   - [Titles Tracker](#titles-tracker)
   - [Achievements Tracker](#achievements-tracker)
+  - [Seasons Tracker](#seasons-tracker)
   - [Experience](#experience)
   - [Horadric Cube](#horadric-cube)
   - [Runes \& Runewords](#runes--runewords)
@@ -29,7 +30,7 @@ A collection of Diablo-themed trackers for [Diablo IV](https://diablo4.blizzard.
 
 ### [Overview](index.html)
 
-Homepage summarizing progress across all trackers (Fishing, Cosmetics, Titles, Achievements) with a per-tracker completion percentage, an overall progress bar, and cards that link to each tracker. Progress is read live from `localStorage`.
+Homepage summarizing progress across all trackers (Fishing, Cosmetics, Titles, Achievements) with a per-tracker completion percentage, an overall progress bar, and cards that link to each tracker. Below the four cards, a full-width Season widget shows the active season's completion percentage, current chapter (stage) and objective count, and can be collapsed (preference retained). Progress is read live from `localStorage`.
 
 ### [Fishing Tracker](fishing.html)
 
@@ -51,7 +52,7 @@ Counter for tracking bovine slaughter across Sanctuary with timer functionality.
 
 ### [Cosmetics Tracker](cosmetics.html)
 
-Comprehensive cosmetics tracker covering the base-game wardrobe and Seasons 8–15. Categories are grouped into a **Game** section (base game) at the top and a **Season** section (Seasons 8–15, chronological) at the bottom. Seasonal cosmetics are bundled into one section per season, with collapsible subsections by item class (Armor, Weapons, Mounts, Pets, Town Portals, Back, and more). Base-game armor and weapon transmogs are imported from the "Armor" and "Weapons" tabs of the "Cosmetics 3.0.0" spreadsheet (every non-shop/event/seasonal wardrobe cosmetic); each item's description notes where to obtain it, and a link icon on the right opens the source guide.
+Comprehensive cosmetics tracker covering the base-game wardrobe and Seasons 8–16. Categories are grouped into a **Game** section (base game) at the top and a **Season** section (Seasons 8–16, chronological) at the bottom. Seasonal cosmetics are bundled into one section per season, with collapsible subsections by item class (Armor, Weapons, Mounts, Pets, Town Portals, Back, and more). Base-game armor and weapon transmogs are imported from the "Armor" and "Weapons" tabs of the "Cosmetics 3.0.0" spreadsheet (every non-shop/event/seasonal wardrobe cosmetic); each item's description notes where to obtain it, and a link icon on the right opens the source guide.
 
 **Game (base game):**
 
@@ -71,6 +72,7 @@ Comprehensive cosmetics tracker covering the base-game wardrobe and Seasons 8–
 - Season 13 — Reckoning (58)
 - Season 14 — Death Awakening (47)
 - Season 15 — Hell's Legacy (41)
+- Season 16 — Tyrael's Gambit (39)
 
 **Features:**
 
@@ -109,9 +111,9 @@ Comprehensive titles tracker covering Season 15 exclusive and permanent titles. 
 
 ### [Achievements Tracker](achievements.html)
 
-Comprehensive in-game Challenges tracker covering the full leveled.gg challenge list: 1,887 challenges across 30 categories — 15 base-game categories (Game group) at the top and Seasons 1–15 (Season group) below, each season grouped by chapter. The difficulty rating (skulls) shows on hover; a link icon on the right opens the source guide where one is available.
+Comprehensive in-game Challenges tracker covering the full leveled.gg challenge list: 661 challenges across 15 base-game categories (seasonal objectives live on the [Seasons tracker](#seasons-tracker)). The difficulty rating (skulls) shows on hover; a link icon on the right opens the source guide where one is available.
 
-**Categories and subcategories (base game first, then Seasons 1–15):**
+**Categories and subcategories (base game):**
 
 - Challenge (45) — flat list
 - Citadel (11) — First Khazra Citadel (11)
@@ -128,7 +130,6 @@ Comprehensive in-game Challenges tracker covering the full leveled.gg challenge 
 - Talisman (6) — flat list
 - War Plans (5) — flat list
 - Feats of Strength (83) — Feats (51), Legacy (32)
-- Season 01 (82) … Season 15 (134) — Chapter 01–07 each (Chapter 01–09 from Season 13)
 
 **Features:**
 
@@ -136,6 +137,17 @@ Comprehensive in-game Challenges tracker covering the full leveled.gg challenge 
 - Click the link icon on the right to open the source guide for that achievement
 - Search, hide unlocked, collapsible categories and subcategories, export/import
 - Progress saved locally in browser
+
+### [Seasons Tracker](seasons.html)
+
+Seasonal objectives (Season Rank chapters) of every season, 1,319 objectives across Seasons 01–16. A row of bordered, numbered buttons at the top switches seasons; the active season (currently 16) is marked with Diablo's green seasonal leaf and opens by default, and the last viewed season is remembered. The selected season shows a non-collapsible info line with its number, name and start/end dates, then its chapters as top-level collapsible sections with one checkbox per objective (the capstone rank gate listed last and highlighted).
+
+**Features:**
+
+- Click any objective to mark it complete
+- Search, hide unlocked, collapse/expand all, export/import, reset per season
+- Summary counters and progress bar for the selected season
+- Progress saved locally in browser (migrated from the achievements store)
 
 ### [Experience](experience.html)
 
@@ -152,7 +164,7 @@ Reference page for the Horadric Cube (Season 15, Lord of Hatred): the recipe cat
 
 ### [Runes & Runewords](runes.html)
 
-Merged reference page for the Season 15 rune system. Top: the 15 Diablo II-named runes used in runewords — 12 new in Season 15, 4 existing — as a single list in order of upgrade (low ladder Tir → … → Sol, high ladder Mal → … → Jah), with type (Ritual/Invocation), seasonal/eternal and the gem required for the next upgrade step as columns; every column header sorts the table. Each rune has a checkbox — ticking runes highlights the runewords that become craftable. Bottom: all 19 Horadric Cube runewords (Enigma, Spirit, Infinity, Grief, Call to Arms, …) as a table with name, item piece, required runes and bonuses; a search box filters by name, runes, bases, affixes, or power, a dropdown filters by item piece, every column header sorts the table, and all columns can be resized by dragging the header edge.
+Reference page for the rune system, split into three tabs. "Runes": all runes still available in Season 16 — the 4 pre-existing ladder runes (Thul, Vex, Ohm, Jah) in order of upgrade, then the standard Vessel of Hatred runes alphabetically — with type (Ritual/Invocation), seasonal/eternal, rarity, effect and the gem required for the next upgrade step as columns; every column header sorts the table. Each rune has a checkbox — ticking runes highlights the runewords that become craftable. "Runewords (archived)": all 19 Horadric Cube runewords (Enigma, Spirit, Infinity, Grief, Call to Arms, …) — removed in Season 16 (patch 3.3.0), kept for reference — as a table with name, item piece, required runes and bonuses; a search box filters by name, runes, bases, affixes, or power, a dropdown filters by item piece, every column header sorts the table, and all columns can be resized by dragging the header edge. "Runes (archived)": the 12 Season 15 anniversary runes (Tir, Eth, Ith, Tal, Ral, Ort, Amn, Sol, Mal, Ist, Lo, Ber) that were removed in Season 16 together with the runewords, in ladder order.
 
 ### [References](references.html)
 
@@ -185,6 +197,7 @@ d4tk/
 ├── cosmetics.html        Cosmetics tracker (shell)
 ├── titles.html           Titles tracker (shell)
 ├── achievements.html     Achievements tracker (shell)
+├── seasons.html          Seasons tracker: numbered season buttons + chapter groups (shell)
 ├── experience.html       Experience tables + Paragon Calculator (shell)
 ├── cube.html             Horadric Cube recipes & Tuning Prisms (shell)
 ├── runes.html            Runes & Runewords: ladder-ordered rune table with checkboxes + runeword table, searchable (shell)
@@ -204,6 +217,7 @@ d4tk/
 │   ├── experience.css    Charts, XP tables, Paragon Calculator
 │   ├── cube.css          Horadric Cube recipe sections and rows
 │   ├── runes.css         Rune ladder table + runeword table, checkboxes, search
+│   ├── seasons.css       Numbered season buttons, green seasonal leaf
 │   └── references.css    Grouped source lists
 └── js/
     ├── tracker.js        Shared engine: D4TK.create (search, hide-collected, collapse,
@@ -214,20 +228,23 @@ d4tk/
     ├── cow.js            Cow counter: timer, undo/redo, keyboard shortcuts (standalone)
     ├── experience.js     Experience page: SVG charts, XP tables, Paragon Calculator
     ├── cube.js           Horadric Cube page: renders js/data/cube-data.js, collapsible sections
+    ├── seasons.js        Seasons page: numbered season buttons (active season gets the green leaf) + collapsible chapter groups per season
     ├── runes.js          Runes & Runewords page: renders js/data/runes-data.js as a sortable ladder-ordered table with rune checkboxes, plus js/data/runewords-data.js as a sortable runeword table (search + item-piece filter + craftable highlighting)
     ├── references.js     References page: collapsible source groups
     ├── nav.js            Shared menubar: burger menu, search placeholders, tooltips, chat-gem button
     ├── data/             The database — plain JS, one file per tracker (editable)
-    │   ├── achievements-data.js  30 categories, 174 subcategories, 1,887 achievements
+    │   ├── achievements-data.js  15 categories, 63 subcategories, 661 achievements
+    │   ├── seasons-data.js       16 seasons (activeSeason 16) with title + start/end dates,
+│   │                         1,319 objectives by chapter
     │   ├── titles-data.js        81 categories, 636 titles
-    │   ├── cosmetics-data.js     15 categories, 1,190 base cosmetics + Mounts/Pets/Shop aggregates
+    │   ├── cosmetics-data.js     16 categories, 1,190 base cosmetics + Mounts/Pets/Shop aggregates
     │   ├── fishing-data.js       10 regions, 123 fish
     │   ├── experience-data.js    Character XP 1-70 + paragon XP 1-300
     │   ├── cube-data.js          Horadric Cube recipes + Tuning Prism affix chart (8 prisms)
-    │   ├── runes-data.js         15 runes in upgrade order (type, season, gem, 
-upgrade)
-    │   └── runewords-data.js     All 19 Season 15 runewords with recipes and affixes 
-(loaded by runes.html)
+    │   ├── runes-data.js         51 available runes + 12 archived Season 15 runes
+(removed in Season 16)
+    │   └── runewords-data.js     All 19 runewords with recipes and affixes (archived —
+removed in Season 16; loaded by runes.html)
     └── worldboss.js      World boss countdown for the top menubar (all pages)
 ```
 
@@ -239,14 +256,15 @@ All tracker data lives in `js/data/` as plain JavaScript — one file per tracke
 
 | File | Exposes | Contents |
 | --- | --- | --- |
-| `js/data/achievements-data.js` | `D4TK_DATA.achievements` | 30 categories (15 game + 15 seasonal), 174 subcategories, 1,887 achievements |
+| `js/data/achievements-data.js` | `D4TK_DATA.achievements` | 15 categories, 63 subcategories, 661 achievements |
+| `js/data/seasons-data.js` | `D4TK_DATA.seasons` | `{ activeSeason, seasons: [{ name, title, start, end, subcategories }] }` — 16 seasons, 1,319 objectives grouped by chapter |
 | `js/data/titles-data.js` | `D4TK_DATA.titles` | 81 categories (64 game + 15 season + 2 feats), 636 titles |
-| `js/data/cosmetics-data.js` | `D4TK_DATA.cosmetics` | 15 categories (4 game + 8 seasonal + Mounts/Pets/Shop), 1,190 base cosmetics plus aggregated Mounts (176), Pets (38) & Shop (89) sections excluded from stats |
+| `js/data/cosmetics-data.js` | `D4TK_DATA.cosmetics` | 16 categories (4 game + 9 seasonal + Mounts/Pets/Shop), 1,190 base cosmetics plus aggregated Mounts (176), Pets (38) & Shop (89) sections excluded from stats |
 | `js/data/fishing-data.js` | `D4TK_DATA.fishing` | 10 regions, 123 fish |
 | `js/data/experience-data.js` | `D4TK_DATA.experience` | Character XP 1-70 + paragon XP 1-300 |
 | `js/data/cube-data.js` | `D4TK_DATA.cube` | Horadric Cube recipes + Tuning Prism affix chart (8 prisms) |
-| `js/data/runes-data.js` | `D4TK_DATA.runes` | 15 runes in upgrade order |
-| `js/data/runewords-data.js` | `D4TK_DATA.runewords` | All 19 Season 15 runewords with recipes and affixes |
+| `js/data/runes-data.js` | `D4TK_DATA.runes` | 51 available runes + 12 archived Season 15 runes (`archivedRunes`) |
+| `js/data/runewords-data.js` | `D4TK_DATA.runewords` | All 19 runewords with recipes and affixes (archived — removed in Season 16) |
 
 Structures:
 
@@ -272,7 +290,7 @@ Fishing rarities: `Common`, `Magic`, `Rare`, `Legendary`, `Unique`, `Mythic`. Fi
 
 Progress lives in `localStorage` under `d4tk-fishing`, `d4tk-fishing-auto` (Fishing challenges auto-ticked from caught fish), `d4tk-cow`, `d4tk-cosmetics`, `d4tk-titles`, `d4tk-achievements`, and `d4tk-experience` (calculator inputs and collapsed sections); UI preferences live under `d4tk-ui-prefs`.
 
-All data follows the in-game collection as documented by community databases (Season 15, patch 3.2.x). Cosmetic data sourced from the "Cosmetics 3.0.0" spreadsheet (Armor & Weapons tabs for the base-game wardrobe, plus the Seasons 8–14 tabs), AusCraft, Icy Veins, D4Guides, Wowhead, Maxroll, and community databases. Title data sourced from the d4guides.gg achievements database (game client data, Season 15 / patch 3.2.3) cross-referenced with SegmentNext, plus BlizzardWatch, Attack of the Fanboy, Sportskeeda, PCGamesN, Wowhead, and Game8. Achievement data sourced from leveled.gg (full challenge list), with per-achievement guide links from XboxAchievements, GamePressure, Fextralife, diablo4.cc, MythicDrop, and Wowhead.
+All data follows the in-game collection as documented by community databases (Season 16, patch 3.3.0). Cosmetic data sourced from the "Cosmetics 3.0.0" spreadsheet (Armor & Weapons tabs for the base-game wardrobe, plus the Seasons 8–14 tabs), AusCraft, Icy Veins, D4Guides, Wowhead, Maxroll, and community databases. Title data sourced from the d4guides.gg achievements database (game client data, Season 15 / patch 3.2.3) cross-referenced with SegmentNext, plus BlizzardWatch, Attack of the Fanboy, Sportskeeda, PCGamesN, Wowhead, and Game8. Achievement data sourced from leveled.gg (full challenge list), with per-achievement guide links from XboxAchievements, GamePressure, Fextralife, diablo4.cc, MythicDrop, and Wowhead.
 
 ## Contributing
 
